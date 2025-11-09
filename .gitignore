@@ -1,0 +1,7 @@
+# Secrets & data
+api_keys.json
+token_stats.json
+user_settings.json
+
+# Logs
+*.log
